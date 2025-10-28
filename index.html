@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bootstrap demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  </head>
+  <body>
+    <!-- Inizio Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"
+          ><img src="./assets/img/LOGO" alt="logo"
+        /></a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+          aria-controls="navbarNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home"
+                >Home</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#saldi">Saldi</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#welcome-summer">Welcome Summer</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#last-minute">Last Minute</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#recensioni">Recensioni</a>
+            </li>
+          </ul>
+        </div>
+         <form class=" d-none d-lg-flex" role="search">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+              aria-label="Search"
+            />
+            <button class="btn btn-outline-success" type="submit">
+              Search
+            </button>
+          </form>
+      </div>
+    </nav>
+    <!-- Fine Navbar -->
+    <header class="py-5">
+      <div class="container bg-light">
+        <div class="card shadow-sm rounded-3 border-0">
+          <div class="card-body text-center py-5">
+            <h1 class="display-5 fw-light mb-3">
+              Eveline-R <small class="text-muted">— Feel the Freedom</small>
+            </h1>
+            <hr class="mx-auto" style="width: 40%; opacity: 0.2" />
+            <p class="lead text-muted mb-4">
+              Scopri le destinazioni più calde del momento!
+            </p>
+            <a href="#" class="btn btn-info btn-lg px-4 text-white"
+              >Prenota ora</a
+            >
+          </div>
+        </div>
+      </div>
+    </header>
+    <!-- Sezione Saldi -->
+    <section id="saldi" class="py-5">
+      <div class="container">
+        <h2 class="mb-4">Saldi</h2>
+        <div class="row g-4 row-cols-2 row-cols-md-3 row-cols-lg-4">
+          <!-- Card 1 -->
+          <div class="col col-md-4">
+            <div class="card border border-2 border-info shadow-sm">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Destination 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Destinazione 1</h5>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Officia et possimus aliquid deserunt veritatis natus ullam
+                  perspiciatis temporibus minima repudiandae!
+                </p>
+                <a href="#" class="btn btn-info">Scopri di più</a>
+              </div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="col col-md-4">
+            <div class="card border border-2 border-info shadow-sm">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Destination 2"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Destinazione 2</h5>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Officia et possimus aliquid deserunt veritatis natus ullam
+                  perspiciatis temporibus minima repudiandae!
+                </p>
+                <a href="#" class="btn btn-info">Scopri di più</a>
+              </div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="col col-md-4">
+            <div class="card border border-2 border-info shadow-sm">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Destination 3"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Destinazione 3</h5>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Officia et possimus aliquid deserunt veritatis natus ullam
+                  perspiciatis temporibus minima repudiandae!
+                </p>
+                <a href="#" class="btn btn-info">Scopri di più</a>
+              </div>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="col d-md-none d-lg-flex">
+            <div class="card border border-2 border-info shadow-sm">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Destination 4"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Destinazione 4</h5>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Officia et possimus aliquid deserunt veritatis natus ullam
+                  perspiciatis temporibus minima repudiandae!
+                </p>
+                <a href="#" class="btn btn-info">Scopri di più</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Fine Sezione Saldi -->
+    <!-- Sezione Welcome Summer -->
+    <section id="welcome-summer" class="py-5">
+      <div class="container">
+        <h2 class="mb-4">Welcome Summer</h2>
+        <div
+          class="row g-4 row-cols-2 row-cols-md-2 row-cols-lg-3 row-cols-xl-3">
+          <!-- Card 1 -->
+          <div class="col col-md-4">
+            <div class="card border-light shadow">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Destination 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Destinazione 1</h5>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Officia et possimus aliquid deserunt veritatis natus ullam
+                  perspiciatis temporibus minima repudiandae!
+                </p>
+                <a href="#" class="btn btn-info">Scopri di più</a>
+                <span class="position-absolute top-0 end-0 translate-middle-y badge rounded-pill text-white bg-danger">HOT <span class="visually-hidden"></span>
+              </div>
+            </div>
+          </div>
+            <!-- Card 2 -->
+            
+          <div class="col col-md-4">
+            <div class="card border-light shadow">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Destination 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Destinazione 1</h5>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Officia et possimus aliquid deserunt veritatis natus ullam
+                  perspiciatis temporibus minima repudiandae!
+                </p>
+                <a href="#" class="btn btn-info">Scopri di più</a>
+                <span class="position-absolute top-0 end-0 translate-middle-y badge rounded-pill text-white bg-danger">HOT <span class="visually-hidden"></span>
+              </div>
+            </div>
+          </div>
+            <!-- Card 3 -->
+              <div class="col col-md-4">
+            <div class="card border-light shadow">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Destination 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Destinazione 1</h5>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Officia et possimus aliquid deserunt veritatis natus ullam
+                  perspiciatis temporibus minima repudiandae!
+                </p>
+                <a href="#" class="btn btn-info">Scopri di più</a>
+                <span class="position-absolute top-0 end-0 translate-middle-y badge rounded-pill text-white bg-danger">HOT <span class="visually-hidden"></span>
+              </div>
+            </div>
+          </div>
+            <!-- Card 4 -->
+               <div class="col col-md-4">
+            <div class="card border-light shadow">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Destination 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Destinazione 1</h5>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Officia et possimus aliquid deserunt veritatis natus ullam
+                  perspiciatis temporibus minima repudiandae!
+                </p>
+                <a href="#" class="btn btn-info">Scopri di più</a>
+                <span class="position-absolute top-0 end-0 translate-middle-y badge rounded-pill text-white bg-danger">HOT <span class="visually-hidden"></span>
+              </div>
+            </div>
+          </div>
+            <!-- Card 5 -->
+           <div class="col col-md-4">
+             <div class="card border-light shadow">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Destination 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Destinazione 1</h5>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Officia et possimus aliquid deserunt veritatis natus ullam
+                  perspiciatis temporibus minima repudiandae!
+                </p>
+                <a href="#" class="btn btn-info">Scopri di più</a>
+                <span class="position-absolute top-0 end-0 translate-middle-y badge rounded-pill text-white bg-danger">HOT <span class="visually-hidden"></span>
+              </div>
+             </div>
+          </div>
+            <!-- Card 6 -->
+           <div class="col col-md-4">
+             <div class="card border-light shadow">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Destination 1"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Destinazione 1</h5>
+                <p class="card-text">
+                  Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                  Officia et possimus aliquid deserunt veritatis natus ullam
+                  perspiciatis temporibus minima repudiandae!
+                </p>
+                <a href="#" class="btn btn-info">Scopri di più</a>
+                <span class="position-absolute top-0 end-0 translate-middle-y badge rounded-pill text-white bg-danger">HOT <span class="visually-hidden"></span>
+              </div>
+             </div>
+            </div>
+      </div>
+    </section>
+    <!-- Fine Sezione Welcome Summer -->
+    <!-- Inizio Sezione Offerte Speciali -->
+     <section id="offerta-del-giorno" class="py-5 d-sm-none d-md-block">
+      <div class="container">
+        <h2 class="mb-4">Offerta del giorno</h2>
+        <div class="row g-4 align-items-center">
+          <div class="col-7">
+            <img
+              src="./assets/img/uruguay.jpg"
+              class="img-fluid rounded shadow"
+              alt="Offerta del giorno"
+              style="box-shadow: 0 4px 6px rgba(0,0,0,0.1);"
+            />
+          </div>
+          <div class="col-3">
+            <h3 class="display-6 mb-2">Località Paradisiaca</h3>
+            <p class="font-monospace mb-2">15 Nov 2025 - 20 Nov 2025</p>
+            <p class="lead mb-3">€599.99</p>
+            <span class="badge bg-dark">Best Offer</span>
+            </div>
+        </div>
+        </div>
+    </section>
+    <!-- Fine Sezione Offerte Speciali -->
+    <!-- Inizio Sezione Last Minute -->
+    <section id="last-minute" class="py-5">
+      <div class="container">
+        <h2 class="mb-4">Last Minute</h2>
+        <div class="row g-4 row-cols-2 row-cols-md-3 row-cols-lg-6">
+          <div class="col">
+            <div class="card rounded shadow">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Last Minute 1"
+              />
+            </div>
+          </div>
+          <!-- Fine prima img -->
+           <!-- Inizio seconda img -->
+            <div class="col">
+            <div class="card rounded shadow">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Last Minute 2"
+              />
+            </div>
+          </div>
+              <!-- Fine seconda img -->
+              <!-- Inizio terza img -->
+            <div class="col">
+            <div class="card rounded shadow">
+              <img  
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Last Minute 3"
+              />
+            </div>          
+          </div>
+              <!-- Fine terza img -->
+              <!-- Inizio quarta img -->
+            <div class="col">
+            <div class="card rounded shadow">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Last Minute 3"
+              />
+            </div>
+          </div>
+              <!-- Fine quarta img -->
+              <!-- Inizio quinta img -->
+            <div class="col">
+            <div class="card rounded shadow">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Last Minute 3"
+              />
+            </div>
+        </div>
+              <!-- Fine quarta img -->
+              <!-- Inizio sesta img -->
+            <div class="col">
+            <div class="card rounded shadow">
+              <img
+                src="./assets/img/uruguay.jpg"
+                class="card-img-top"
+                alt="Last Minute 3"
+              />
+            </div>
+            </div>
+              <!-- Fine sesta img -->
+      </div>
+    </section>
+    <!-- Fine Sezione Last Minute -->
+    <!-- Inizio Sezione Recensioni -->
+    <!-- SEZIONE DICONO DI NOI -->
+    <section id="recensioni" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-5">Dicono di noi</h2>
+
+    <!-- Recensione 1 -->
+    <div class="row mb-4 align-items-start">
+      <!-- Colonna immagine -->
+      <div class="col-2 col-md-1 d-flex justify-content-center">
+       <svg xmlns="http://www.w3.org/2000/svg" width="50px" height="50px" fill="currentColor" class="bi bi-person-circle rounded-circle border border-2 border-info" viewBox="0 0 16 16">
+  <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+  <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
+</svg>
+      </div>
+      <!-- Colonna testo -->
+      <div class="col-10 col-md-11">
+        <h6 class="fw-semibold mb-1">Username</h6>
+        <p class="text-muted mb-0">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+          Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+        </p>
+      </div>
+    </div>
+
+    <!-- Recensione 2 -->
+    <div class="row mb-4 align-items-start">
+      <div class="col-2 col-md-1 d-flex justify-content-center">
+        <svg xmlns="http://www.w3.org/2000/svg" width="50px" height="50px" fill="currentColor" class="bi bi-person-circle rounded-circle border border-2 border-info" viewBox="0 0 16 16">
+  <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+  <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
+</svg>
+      </div>
+      <div class="col-10 col-md-11">
+        <h6 class="fw-semibold mb-1">Username</h6>
+        <p class="text-muted mb-0">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+          Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+        </p>
+      </div>
+    </div>
+
+    <!-- Recensione 3 -->
+    <div class="row mb-4 align-items-start">
+      <div class="col-2 col-md-1 d-flex justify-content-center">
+       <svg xmlns="http://www.w3.org/2000/svg" width="50px" height="50px" fill="currentColor" class="bi bi-person-circle rounded-circle border border-2 border-info" viewBox="0 0 16 16">
+  <path d="M11 6a3 3 0 1 1-6 0 3 3 0 0 1 6 0"/>
+  <path fill-rule="evenodd" d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8m8-7a7 7 0 0 0-5.468 11.37C3.242 11.226 4.805 10 8 10s4.757 1.225 5.468 2.37A7 7 0 0 0 8 1"/>
+</svg>
+      </div>
+      <div class="col-10 col-md-11">
+        <h6 class="fw-semibold mb-1">Username</h6>
+        <p class="text-muted mb-0">
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
+          Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+          Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+        </p>
+      </div>
+    </div>
+  </div>
+    </section>
+    <!-- Fine Sezione Recensioni -->
+     <!-- Inzio Footer -->
+      <footer class="bg-dark text-white text-center py-5 position-relative">
+      <div class="container">
+        <button class="btn btn-outline-secondary mb-3">Contattaci</button>
+        <p class="mb-0">&copy; 2024 Eveline-R. Tutti i diritti riservati.</p>
+      </div>
+      <!-- Pulsanti fissi -->
+     <div class="position-absolute bottom-0 end-0 p-3 d-flex flex-column gap-2">
+     <button class="btn btn-sm btn-outline-info shadow" id="contaViaggi" onclick="contaViaggi()">
+      <i class="bi bi-list-columns-reverse"></i>
+      </button>
+       <button class="btn btn-sm btn-outline-danger shadow" id="rimuoviCards" onclick="rimuoviCards()">
+       <i class="bi bi-trash"></i>
+       </button>
+    </div>
+   </footer>
+    <!-- Fine Footer -->
+    <!-- Modal di contatto -->
+    <div class="modal fade" id="contactModal" tabindex="-1">
+      <div class="modal-dialog">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="modal-title">Contattaci</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+          </div>
+          <div class="modal-body">
+            <form>
+              <div class="mb-3">
+                <label for="emailInput" class="form-label">Email</label>
+                <input type="email" class="form-control" id="emailInput" required>
+              </div>
+              <div class="mb-3">
+                <label for="messageInput" class="form-label">Messaggio</label>
+                <textarea class="form-control" id="messageInput" rows="3" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary">Invia</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+    <script>
+
+      // 13) Funzione per contare i viaggi
+      function contaViaggi() {
+        const cards = document.querySelectorAll('.card');
+        alert(`Numero totale di viaggi nella pagina: ${cards.length}`);
+      }
+
+      // 14-15) Gestione del modale
+      document.querySelector('button.btn-outline-secondary').addEventListener('click', function() {
+        const modal = new bootstrap.Modal(document.getElementById('contactModal'));
+        modal.show();
+      });
+      // 17) Funzione per rimuovere tutte le card
+      function rimuoviCards() {
+        document.querySelectorAll('.card').forEach(card => {
+          card.remove();
+        });
+      }
+       </script>
+  </body>
+</html>
